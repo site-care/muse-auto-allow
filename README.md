@@ -1,8 +1,8 @@
 # Muse Auto Allow
 
-![Muse Auto Allow: repetitive approval prompts dissolving into an unblocked path](assets/hero.png)
+![Muse Auto Allow: repetitive approval prompts dissolving into an unblocked path](assets/hero-atari.png)
 
-Muse Auto Allow is a small Chrome extension that clicks visible **Allow** buttons for you, but only on websites where you explicitly turn it on.
+Muse Auto Allow is a small browser extension for people using Muse in the browser. It clicks visible **Allow** buttons for you, but only on websites where you explicitly turn it on.
 
 > Unofficial community tool. Not affiliated with or endorsed by Meta or Muse.
 
@@ -30,7 +30,7 @@ Muse Auto Allow is completely free. There is no paid tier, account, subscription
 
 ## Typical use case
 
-You give Muse a long browser task, for example researching dozens of pages, updating listings, checking accounts, or working through a repetitive web workflow. Muse can do the work, but every so often it stops and waits for you to click **Allow**. If you walk away, the whole task sits idle until you come back.
+You use Muse in Chrome and give it a long browser task, for example researching dozens of pages, updating listings, checking accounts, or working through a repetitive web workflow. Muse can do the work, but every so often it stops and waits for you to click **Allow**. If you walk away, the whole task sits idle until you come back.
 
 With Muse Auto Allow enabled for that website, those routine Allow prompts are clicked as they appear and the task keeps moving. You still decide which website to trust by turning the extension on for that origin, and you can turn it off again with one click.
 
@@ -57,23 +57,41 @@ Muse Auto Allow clicks approval buttons without asking you each time. Only enabl
 
 The extension is off by default. Enabling one origin does not enable any other origin.
 
-## Install
+## Browser support
+
+- **Chrome, Edge, Brave, Opera, Vivaldi, and other Chromium browsers:** use `muse-auto-allow-v1.1.0.zip`.
+- **Firefox:** use `muse-auto-allow-firefox-v1.1.0.zip`. It has a Firefox-specific manifest.
+- **Safari:** not supported yet. Safari extensions need a separate macOS app wrapper and Apple signing, so there is no honest one-click Safari download in this release.
+
+## Install in Chrome and other Chromium browsers
 
 Muse Auto Allow is not in the Chrome Web Store, so install it from the GitHub release:
 
 1. Download `muse-auto-allow-v1.1.0.zip` from the [latest release](https://github.com/site-care/muse-auto-allow/releases/latest).
-2. Unzip it into a folder you will keep. Chrome loads the extension from that folder, so do not delete it after installing.
-3. Open `chrome://extensions` in Chrome.
-4. Enable **Developer mode** in the top right.
+2. Unzip it into a folder you will keep. The browser loads the extension from that folder, so do not delete it after installing.
+3. Open the extensions page: `chrome://extensions` in Chrome, `edge://extensions` in Edge, or `brave://extensions` in Brave.
+4. Enable **Developer mode**.
 5. Click **Load unpacked**.
 6. Select the unzipped folder, the one containing `manifest.json`.
-7. Pin Muse Auto Allow from Chrome's extensions menu so its icon stays visible.
-8. Open Muse or another website where you want to use it, then click the extension icon once to enable it for that website. The icon turns green and shows `ON`.
+7. Pin Muse Auto Allow from the browser extensions menu so its icon stays visible.
+8. Open Muse in the browser, or another website where you want to use it, then click the extension icon once to enable it for that website. The icon turns green and shows `ON`.
 9. Click the icon again on the same website to turn it off.
 
-To update, download the new release, unzip it over the same folder, then click the reload icon for Muse Auto Allow on `chrome://extensions`.
+To update, download the new release, unzip it over the same folder, then click the reload icon for Muse Auto Allow on the extensions page.
 
 A `.crx` file is not provided because Chrome blocks normal off-store CRX installation on Windows and macOS. The ZIP plus **Load unpacked** is the supported way to install this extension outside the Chrome Web Store.
+
+## Install in Firefox
+
+Firefox requires extensions to be signed by Mozilla for permanent installation in the regular release. Until Muse Auto Allow is published and signed through Mozilla Add-ons, the Firefox ZIP can be loaded temporarily for testing:
+
+1. Download `muse-auto-allow-firefox-v1.1.0.zip` from the [latest release](https://github.com/site-care/muse-auto-allow/releases/latest) and unzip it.
+2. Open `about:debugging#/runtime/this-firefox` in Firefox.
+3. Click **Load Temporary Add-on**.
+4. Select `manifest.json` in the unzipped folder.
+5. Open Muse in Firefox and click the extension icon once to enable it for that website.
+
+Temporary add-ons are removed when Firefox restarts. A permanent Firefox install needs a Mozilla-signed package from Mozilla Add-ons.
 
 ## How it works
 
