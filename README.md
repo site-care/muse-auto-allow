@@ -2,7 +2,7 @@
 
 ![Muse Auto Allow: repetitive approval prompts dissolving into an unblocked path](assets/hero-atari.png)
 
-Muse Auto Allow is a small browser extension for people using Muse in the browser. It clicks visible **Allow** buttons for you, but only on websites where you explicitly turn it on.
+Muse Auto Allow is a small browser extension for people using Muse in the browser. It clicks the exact visible **Allow** button for you, but only on websites where you explicitly turn it on.
 
 > Unofficial community tool. Not affiliated with or endorsed by Meta or Muse.
 
@@ -23,6 +23,14 @@ It removes that repetitive step only for websites you choose:
 - It does not run on Claude or Anthropic websites.
 
 This is useful for long-running browser automation, testing, and other repetitive workflows where the same approval prompt keeps interrupting work you have already decided to allow.
+
+## Exactly what it clicks
+
+Muse Auto Allow clicks only a visible button whose label is exactly **Allow**.
+
+It does **not** click **Allow once**. It also does not click **Allow always**, **Approve**, **Continue**, **OK**, or any other confirmation button. If a prompt offers **Allow once** instead of plain **Allow**, this extension leaves it alone and you still decide yourself.
+
+That distinction is intentional. The extension is for the repetitive plain **Allow** prompts that interrupt Muse in the browser during a task you have already chosen to run on a website you explicitly enabled. It is not a general auto-approve tool for every dialog a website can show.
 
 ## Free and open source
 
