@@ -28,12 +28,21 @@ The extension is off by default. Enabling one origin does not enable any other o
 
 ## Install
 
-1. Download or clone this repository.
-2. Open `chrome://extensions` in Chrome.
-3. Enable **Developer mode**.
-4. Click **Load unpacked**.
-5. Select the repository folder.
-6. Open a website where you want to use Muse Auto Allow and click the extension icon to enable it for that origin.
+Muse Auto Allow is not in the Chrome Web Store, so install it from the GitHub release:
+
+1. Download `muse-auto-allow-v1.1.0.zip` from the [latest release](https://github.com/site-care/muse-auto-allow/releases/latest).
+2. Unzip it into a folder you will keep. Chrome loads the extension from that folder, so do not delete it after installing.
+3. Open `chrome://extensions` in Chrome.
+4. Enable **Developer mode** in the top right.
+5. Click **Load unpacked**.
+6. Select the unzipped folder, the one containing `manifest.json`.
+7. Pin Muse Auto Allow from Chrome's extensions menu so its icon stays visible.
+8. Open Muse or another website where you want to use it, then click the extension icon once to enable it for that website. The icon turns green and shows `ON`.
+9. Click the icon again on the same website to turn it off.
+
+To update, download the new release, unzip it over the same folder, then click the reload icon for Muse Auto Allow on `chrome://extensions`.
+
+A `.crx` file is not provided because Chrome blocks normal off-store CRX installation on Windows and macOS. The ZIP plus **Load unpacked** is the supported way to install this extension outside the Chrome Web Store.
 
 ## How it works
 
