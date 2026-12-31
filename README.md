@@ -59,7 +59,7 @@ The extension is off by default. Enabling one origin does not enable any other o
 
 ## Browser support
 
-- **Chrome, Edge, Brave, Opera, Vivaldi, and other Chromium browsers:** use `muse-auto-allow-v1.1.0.zip`.
+- **Chrome, Edge, Brave, Opera, Vivaldi, and other Chromium browsers:** use `muse-auto-allow-chromium-v1.1.0.zip`.
 - **Firefox:** use `muse-auto-allow-firefox-v1.1.0.zip`. It has a Firefox-specific manifest.
 - **Safari:** not supported yet. Safari extensions need a separate macOS app wrapper and Apple signing, so there is no honest one-click Safari download in this release.
 
@@ -67,7 +67,7 @@ The extension is off by default. Enabling one origin does not enable any other o
 
 Muse Auto Allow is not in the Chrome Web Store, so install it from the GitHub release:
 
-1. Download `muse-auto-allow-v1.1.0.zip` from the [latest release](https://github.com/site-care/muse-auto-allow/releases/latest).
+1. Download `muse-auto-allow-chromium-v1.1.0.zip` from the [latest release](https://github.com/site-care/muse-auto-allow/releases/latest).
 2. Unzip it into a folder you will keep. The browser loads the extension from that folder, so do not delete it after installing.
 3. Open the extensions page: `chrome://extensions` in Chrome, `edge://extensions` in Edge, or `brave://extensions` in Brave.
 4. Enable **Developer mode**.
