@@ -51,7 +51,7 @@ You do not need to take our word for it, and you do not need to read JavaScript 
 A useful prompt is:
 
 ```text
-Review this Chrome extension before I install it. Read manifest.json,
+Review this browser extension before I install it. Read manifest.json,
 background.js, and content.js. Explain in plain language what it can access,
 what it clicks, what data it stores, whether it sends data anywhere, which
 websites it runs on, and what could go wrong if I enable it on a website.
