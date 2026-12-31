@@ -40,7 +40,9 @@ Muse Auto Allow is completely free. There is no paid tier, account, subscription
 
 You use Muse in Chrome and give it a long browser task, for example researching dozens of pages, updating listings, checking accounts, or working through a repetitive web workflow. Muse can do the work, but every so often it stops and waits for you to click **Allow**. If you walk away, the whole task sits idle until you come back.
 
-With Muse Auto Allow enabled for that website, those routine Allow prompts are clicked as they appear and the task keeps moving. You still decide which website to trust by turning the extension on for that origin, and you can turn it off again with one click.
+A concrete example is posting to Facebook through Muse in the browser. Muse may ask for plain **Allow** before every post, comment, or similar action. One approval is fine. Twenty approvals during one posting run are not: the run keeps stopping, and you have to stay at the computer clicking the same button before each post or comment can go out.
+
+With Muse Auto Allow enabled for that website, those routine plain **Allow** prompts are clicked as they appear and the posting run keeps moving. You still decide which website to trust by turning the extension on for that origin, and you can turn it off again with one click. Prompts that say **Allow once** are not clicked.
 
 ## Do not trust it? Have AI review the code
 
