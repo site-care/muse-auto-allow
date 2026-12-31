@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Muse Auto Allow",
+  "version": "1.1.0",
+  "description": "Automatically clicks Allow buttons on websites you enable. Green means on, red means off.",
+  "permissions": ["storage", "tabs"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_title": "Muse Auto Allow: off",
+    "default_icon": { "16": "icons/off16.png", "32": "icons/off32.png" }
+  },
+  "icons": { "48": "icons/on48.png", "128": "icons/on128.png" },
+  "content_scripts": [{
+    "matches": ["http://*/*", "https://*/*"],
+    "exclude_matches": ["*://*.claude.ai/*", "*://*.claude.com/*", "*://*.anthropic.com/*"],
+    "js": ["content.js"],
+    "all_frames": true,
+    "run_at": "document_idle"
+  }]
+}
