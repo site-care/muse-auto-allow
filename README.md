@@ -1,5 +1,7 @@
 # Muse Auto Allow
 
+![Muse Auto Allow: repetitive approval prompts dissolving into an unblocked path](assets/hero.png)
+
 Muse Auto Allow is a small Chrome extension that clicks visible **Allow** buttons for you, but only on websites where you explicitly turn it on.
 
 > Unofficial community tool. Not affiliated with or endorsed by Meta or Muse.
@@ -9,6 +11,8 @@ Muse Auto Allow is a small Chrome extension that clicks visible **Allow** button
 AI agents and browser automation often stop mid-task and wait for a human to click **Allow**. The approval itself takes one second, but it can appear again and again during a long task. That turns supposedly autonomous work into babysitting: you cannot leave the computer, the task stalls until you return, and your attention keeps getting pulled back to the same repetitive prompt.
 
 Muse Auto Allow solves that specific interruption. Once you enable it for a trusted website, it watches for visible Allow buttons and clicks them as they appear, so routine approvals no longer block the task or require you to sit in front of the screen.
+
+![Before: repeated Allow prompts stall the agent. After: Muse Auto Allow clicks them and work continues.](assets/before-after.png)
 
 It removes that repetitive step only for websites you choose:
 
