@@ -24,6 +24,33 @@ It removes that repetitive step only for websites you choose:
 
 This is useful for long-running browser automation, testing, and other repetitive workflows where the same approval prompt keeps interrupting work you have already decided to allow.
 
+## Free and open source
+
+Muse Auto Allow is completely free. There is no paid tier, account, subscription, tracking, or upsell. The full source code is in this repository under the MIT license, so anyone can inspect it, modify it, or redistribute it.
+
+## Typical use case
+
+You give Muse a long browser task, for example researching dozens of pages, updating listings, checking accounts, or working through a repetitive web workflow. Muse can do the work, but every so often it stops and waits for you to click **Allow**. If you walk away, the whole task sits idle until you come back.
+
+With Muse Auto Allow enabled for that website, those routine Allow prompts are clicked as they appear and the task keeps moving. You still decide which website to trust by turning the extension on for that origin, and you can turn it off again with one click.
+
+## Do not trust it? Have AI review the code
+
+You do not need to take our word for it, and you do not need to read JavaScript yourself. Download the release ZIP or clone this repository, give the files to an AI assistant you trust, and ask it to audit the extension before you install it.
+
+A useful prompt is:
+
+```text
+Review this Chrome extension before I install it. Read manifest.json,
+background.js, and content.js. Explain in plain language what it can access,
+what it clicks, what data it stores, whether it sends data anywhere, which
+websites it runs on, and what could go wrong if I enable it on a website.
+Point to the exact lines behind each claim and give me a clear install or
+do-not-install recommendation.
+```
+
+That review is not a guarantee, but it is a practical way to understand the code without trusting the author blindly. The extension is intentionally small: three source files, no build step, no external dependencies, and no network requests of its own.
+
 ## Safety
 
 Muse Auto Allow clicks approval buttons without asking you each time. Only enable it on websites you trust and only when you understand what those approvals permit. An Allow button may grant access, approve an action, or confirm a change.
